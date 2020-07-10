@@ -1,5 +1,5 @@
 # Welcome to the xavier-nx-dev wiki!
-## I will be documenting the setup of the NVIDIA Jetson Xavier NX Developer Kit
+## Documenting the setup of the NVIDIA Jetson Xavier NX Developer Kit
 
 ### Step 1 - Purchase a NVIDIA Jetson Xavier NX [Developer Kit](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-xavier-nx/?ncid=pa-srch-goog-36358&gclid=EAIaIQobChMIzN7RganD6gIVkonICh1_ZgQ2EAAYASAAEgIdF_D_BwE#cid=em02_pa-srch-goog_en-us), [SanDisk MobileMate](https://www.amazon.com/SanDisk-MobileMate-microSD-Card-Reader/dp/B07G5JV2B5), as well as a Micro SD Card.
 
@@ -9,7 +9,7 @@
 * Attach a [USB Bus](https://www.amazon.com/gp/product/B00DQFGH80/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 * Connect a [Logitech C920S HD Pro Webcam](https://www.amazon.com/gp/product/B07K95WFWM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
-* Connect a [Adafruit touch screen (HDMI Backpack)](https://www.amazon.com/ADAFRUIT-INDUSTRIES-2260-HDMI-BACKPACK/dp/B011P0ODN8/ref=sr_1_4?dchild=1&keywords=adafruit+hdmi+backpack&qid=1594409240&s=electronics&sr=1-4)
+* Connect an [Adafruit touch screen (HDMI Backpack)](https://www.amazon.com/ADAFRUIT-INDUSTRIES-2260-HDMI-BACKPACK/dp/B011P0ODN8/ref=sr_1_4?dchild=1&keywords=adafruit+hdmi+backpack&qid=1594409240&s=electronics&sr=1-4)
 
 * Lastly, connect a [remote keyboard](https://www.amazon.com/gp/product/B01E3B81HU/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
 
