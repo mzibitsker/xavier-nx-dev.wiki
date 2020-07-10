@@ -1,8 +1,18 @@
 # Welcome to the xavier-nx-dev wiki!
 I will be documenting the setup of the NVIDIA Jetson Xavier NX Developer Kit
 
-Step 1 - Purchase a NVIDIA Jetson Xavier NX Developer Kit [URL](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-xavier-nx/?ncid=pa-srch-goog-36358&gclid=EAIaIQobChMIzN7RganD6gIVkonICh1_ZgQ2EAAYASAAEgIdF_D_BwE#cid=em02_pa-srch-goog_en-us)
+Step 1 - Purchase a NVIDIA Jetson Xavier NX Developer Kit [URL](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-xavier-nx/?ncid=pa-srch-goog-36358&gclid=EAIaIQobChMIzN7RganD6gIVkonICh1_ZgQ2EAAYASAAEgIdF_D_BwE#cid=em02_pa-srch-goog_en-us), [SanDisk MobileMate](https://www.amazon.com/SanDisk-MobileMate-microSD-Card-Reader/dp/B07G5JV2B5), as well as a Micro SD Card.
 
-Step 2 - Unbox the NVIDIA Jetson Xavier NX Developer Kit, attach a [USB Bus](https://www.amazon.com/gp/product/B00DQFGH80/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), Logitech [Logitech C920S HD Pro Webcame](https://www.amazon.com/gp/product/B07K95WFWM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+Step 2 - Unbox the NVIDIA Jetson Xavier NX Developer Kit, attach a [USB Bus](https://www.amazon.com/gp/product/B00DQFGH80/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), [Logitech C920S HD Pro Webcame](https://www.amazon.com/gp/product/B07K95WFWM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1),[Adafruit touch screen (HDMI Backpack)](https://www.amazon.com/ADAFRUIT-INDUSTRIES-2260-HDMI-BACKPACK/dp/B011P0ODN8/ref=sr_1_4?dchild=1&keywords=adafruit+hdmi+backpack&qid=1594409240&s=electronics&sr=1-4), and [remote keyboard](https://www.amazon.com/gp/product/B01E3B81HU/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
+
+Step 3 - Download the Jetson Xavier NX Developer Kit SD Card Image [Downloadable-URL](https://developer.nvidia.com/jetson-nx-developer-kit-sd-card-image)
+
+Step 4 - Flash a micro SD Card using Etcher on your local host & follow documentation via the NVIDIA Getting Started page.
+
+Download Etcher [URL](https://www.balena.io/etcher/)
+Writing the SD Card Image [[NVIDIA - Getting Started With Jetson Xavier NX Developer Kit]](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write)
+
+
+
 
 
