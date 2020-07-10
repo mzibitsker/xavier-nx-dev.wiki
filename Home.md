@@ -4,7 +4,7 @@
 ### Step 1 - Purchase a NVIDIA Jetson Xavier NX Developer Kit [URL](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-xavier-nx/?ncid=pa-srch-goog-36358&gclid=EAIaIQobChMIzN7RganD6gIVkonICh1_ZgQ2EAAYASAAEgIdF_D_BwE#cid=em02_pa-srch-goog_en-us), [SanDisk MobileMate](https://www.amazon.com/SanDisk-MobileMate-microSD-Card-Reader/dp/B07G5JV2B5), as well as a Micro SD Card.
 
 ### Step 2 - Unbox the NVIDIA Jetson Xavier NX Developer Kit
-![](https://github.com/mzibitsker/xavier-nx-dev/blob/master/IMG_4140.jpg), 
+![](https://github.com/mzibitsker/xavier-nx-dev/blob/master/IMG_4140.jpg) 
 
 * Attach a [USB Bus] (https://www.amazon.com/gp/product/B00DQFGH80/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 * Connect a [Logitech C920S HD Pro Webcam](https://www.amazon.com/gp/product/B07K95WFWM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
@@ -20,7 +20,7 @@
 * Download Etcher [URL](https://www.balena.io/etcher/)
 * Writing the SD Card Image [[NVIDIA - Getting Started With Jetson Xavier NX Developer Kit]](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write)
 
-Step 5 - Setup Nvidia-docker [Nvidia docker wiki page](https://github.com/NVIDIA/nvidia-docker/wiki/NVIDIA-Container-Runtime-on-Jetson)
+### Step 5 - Setup [Nvidia-docker] [Nvidia docker wiki page](https://github.com/NVIDIA/nvidia-docker/wiki/NVIDIA-Container-Runtime-on-Jetson)
 
 
 
