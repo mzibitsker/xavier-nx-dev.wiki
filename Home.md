@@ -6,7 +6,7 @@
 ### Step 2 - Unbox the NVIDIA Jetson Xavier NX Developer Kit
 ![](https://github.com/mzibitsker/xavier-nx-dev/blob/master/IMG_4140.jpg) 
 
-* Attach a [USB Bus] (https://www.amazon.com/gp/product/B00DQFGH80/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+* Attach a [USB Bus](https://www.amazon.com/gp/product/B00DQFGH80/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 * Connect a [Logitech C920S HD Pro Webcam](https://www.amazon.com/gp/product/B07K95WFWM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
 * Connect a [Adafruit touch screen (HDMI Backpack)](https://www.amazon.com/ADAFRUIT-INDUSTRIES-2260-HDMI-BACKPACK/dp/B011P0ODN8/ref=sr_1_4?dchild=1&keywords=adafruit+hdmi+backpack&qid=1594409240&s=electronics&sr=1-4)
