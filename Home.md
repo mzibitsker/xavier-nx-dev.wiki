@@ -9,8 +9,10 @@ Step 3 - Download the Jetson Xavier NX Developer Kit SD Card Image [Downloadable
 
 Step 4 - Flash a micro SD Card using Etcher on your local host & follow documentation via the NVIDIA Getting Started page.
 
-Download Etcher [URL](https://www.balena.io/etcher/)
-Writing the SD Card Image [[NVIDIA - Getting Started With Jetson Xavier NX Developer Kit]](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write)
+* Download Etcher [URL](https://www.balena.io/etcher/)
+* Writing the SD Card Image [[NVIDIA - Getting Started With Jetson Xavier NX Developer Kit]](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write)
+
+Step 5 - Setup Nvidia-docker [Nvidia docker wiki page](https://github.com/NVIDIA/nvidia-docker/wiki/NVIDIA-Container-Runtime-on-Jetson)
 
 
 
