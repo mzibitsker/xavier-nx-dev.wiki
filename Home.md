@@ -22,7 +22,7 @@
 
 ### Step 5 - Setup [Nvidia-docker] [Nvidia docker wiki page](https://github.com/NVIDIA/nvidia-docker/wiki/NVIDIA-Container-Runtime-on-Jetson)
 
-### Step 6 - Configure SSH with X11 Forwarding to display screen via SSH. See /etc/ssh/ directory for config files [directory](https://github.com/mzibitsker/xavier-nx-dev/tree/master/etc/ssh)
+### Step 6 - Configure SSH with X11 Forwarding to display screen via SSH. See /etc/ssh/  [directory](https://github.com/mzibitsker/xavier-nx-dev/tree/master/etc/ssh) for config files
 
 
 
