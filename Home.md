@@ -20,9 +20,14 @@
 * Download Etcher [URL](https://www.balena.io/etcher/)
 * Writing the SD Card Image [[NVIDIA - Getting Started With Jetson Xavier NX Developer Kit]](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write)
 
-### Step 5 - Setup [Nvidia-docker] [Nvidia docker wiki page](https://github.com/NVIDIA/nvidia-docker/wiki/NVIDIA-Container-Runtime-on-Jetson)
+### Step 5 - Power on device. 
+* Plug in 19V AC power and connect the power to the board.
+* Device will automatically boot and log itself in. 
+* Configure appropriate settings for your use case (SSH, Docker, Kubernetes, etc.) 
 
-### Step 6 - Configure SSH with X11 Forwarding to display screen via SSH. See /etc/ssh/  [directory](https://github.com/mzibitsker/xavier-nx-dev/tree/master/etc/ssh) for config files
+### Step 6 - Setup [Nvidia-docker] [Nvidia docker wiki page](https://github.com/NVIDIA/nvidia-docker/wiki/NVIDIA-Container-Runtime-on-Jetson)
+
+### Step 7 - Configure SSH with X11 Forwarding to display screen via SSH. See /etc/ssh/  [directory](https://github.com/mzibitsker/xavier-nx-dev/tree/master/etc/ssh) for config files
 
 
 
