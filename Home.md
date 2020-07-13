@@ -41,6 +41,9 @@
 `$ sudo apt update`
 `$ sudo apt install python3-gi python3-dev python3-gst-1.0 -y `
 
+### Step 10 - Download TLT [Transfer Learning Toolkit Getting Started](https://developer.nvidia.com/tlt-getting-started)
+*[Metropolis Documentation](https://docs.nvidia.com/metropolis/TLT/tlt-getting-started-guide/index.html)
+
 
 
 
