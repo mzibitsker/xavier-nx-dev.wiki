@@ -48,6 +48,8 @@
 ### Step 11 - Test Basic Gstreamer pipeline with USB webcam
 *`gst-launch-1.0 v4l2src device=/dev/video0 ! xvimagesink`
 
+### Step 12 - Install Kubernetes [Data Center Documentation [Local GPU version]](https://docs.nvidia.com/datacenter/kubernetes/kubernetes-upstream/index.html)
+
 
 
 
