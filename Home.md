@@ -29,6 +29,8 @@
 
 ### Step 7 - Configure SSH with X11 Forwarding to display screen via SSH. See /etc/ssh/  [directory](https://github.com/mzibitsker/xavier-nx-dev/tree/master/etc/ssh) for config files
 
+### Step 8 - DeepStream [Getting Started](https://developer.nvidia.com/deepstream-getting-started) 
+
 
 
 
