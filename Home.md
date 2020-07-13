@@ -43,6 +43,7 @@
 
 ### Step 10 - Download TLT [Transfer Learning Toolkit Getting Started](https://developer.nvidia.com/tlt-getting-started)
 *[Metropolis Documentation](https://docs.nvidia.com/metropolis/TLT/tlt-getting-started-guide/index.html)
+* Pull command `docker pull nvcr.io/nvidia/tlt-streamanalytics:v2.0_dp_py2`
 
 
 
