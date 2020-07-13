@@ -36,6 +36,10 @@
 ``sudo dpkg -i deepstream-5.0_5.0.0-1_arm64.deb`` 
 ``sudo apt-get install -f`` 
 
+### Step 9 - Download [Python Sample Apps & Bindings](https://github.com/NVIDIA-AI-IOT/deepstream_python_apps)
+`$ sudo apt update`
+`$ sudo apt install python3-gi python3-dev python3-gst-1.0 -y `
+
 
 
 
