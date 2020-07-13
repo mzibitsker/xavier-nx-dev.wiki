@@ -45,8 +45,9 @@
 *[Metropolis Documentation](https://docs.nvidia.com/metropolis/TLT/tlt-getting-started-guide/index.html)
 * Pull command `docker pull nvcr.io/nvidia/tlt-streamanalytics:v2.0_dp_py2`
 
-### Step 11 - Test Basic Gstreamer pipeline with USB webcam
-*`gst-launch-1.0 v4l2src device=/dev/video0 ! xvimagesink`
+### Step 11 - Test Basic Gstreamer pipelines
+* With USB webcam `gst-launch-1.0 v4l2src device=/dev/video0 ! xvimagesink`
+* With RTSP Stream `gst-launch-1.0 rtspsrc location=<rtsp_url> latency=0 ! decodebin ! fpsdisplaysink text-overlay=true -v`
 
 ### Step 12 - Install Kubernetes [Data Center Documentation [Local GPU version]](https://docs.nvidia.com/datacenter/kubernetes/kubernetes-upstream/index.html)
 
