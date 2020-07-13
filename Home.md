@@ -29,7 +29,11 @@
 
 ### Step 7 - Configure SSH with X11 Forwarding to display screen via SSH. See /etc/ssh/  [directory](https://github.com/mzibitsker/xavier-nx-dev/tree/master/etc/ssh) for config files
 
-### Step 8 - DeepStream [Getting Started](https://developer.nvidia.com/deepstream-getting-started) 
+### Step 8 - DeepStream [Getting Started](https://developer.nvidia.com/deepstream-getting-started)
+* Download debian file
+* After download completes, install by: 
+``sudo dpkg -i deepstream-5.0_5.0.0-1_arm64.deb`` 
+``sudo apt-get install -f`` 
 
 
 
