@@ -32,6 +32,7 @@
 ### Step 8 - DeepStream [Getting Started](https://developer.nvidia.com/deepstream-getting-started)
 * Download debian file
 * After download completes, install by: 
+``cd Downloads `` 
 ``sudo dpkg -i deepstream-5.0_5.0.0-1_arm64.deb`` 
 ``sudo apt-get install -f`` 
 
