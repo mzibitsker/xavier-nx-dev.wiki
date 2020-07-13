@@ -45,6 +45,10 @@
 *[Metropolis Documentation](https://docs.nvidia.com/metropolis/TLT/tlt-getting-started-guide/index.html)
 * Pull command `docker pull nvcr.io/nvidia/tlt-streamanalytics:v2.0_dp_py2`
 
+### Step 11 - Test Basic Gstreamer pipeline with USB webcam
+*`gst-launch-1.0 v4l2src device=/dev/video0 ! xvimagesink`
+
+
 
 
 
