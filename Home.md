@@ -51,6 +51,8 @@
 
 ### Step 12 - Install Kubernetes [Data Center Documentation [Local GPU version]](https://docs.nvidia.com/datacenter/kubernetes/kubernetes-upstream/index.html)
 
+### Step 13 - Install nginx to enable the configuration of a RTMP server [[nginx documentation]](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/?_ga=2.177820834.643695471.1594853926-465382293.1594853926#installing-nginx-dependencies)
+
 
 
 
